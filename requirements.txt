@@ -1,1 +1,11 @@
-volcengine-python-sdk[ark]
+# 核心：火山方舟（Ark）官方 SDK，提供 Seedream 文生图能力
+volcengine-python-sdk[ark]>=1.0.144
+
+# verify_image.py：用 openai 兼容客户端调用 doubao-vision 视觉模型
+openai>=1.40.0
+
+# 可选但推荐：自动加载 .env，避免手动 export
+python-dotenv>=1.0.1
+
+# 可选：用于本地图像后处理（图生图缩放、叠加水印等扩展）
+pillow>=10.3.0

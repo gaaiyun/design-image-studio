@@ -1,4 +1,38 @@
+# Python
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Project outputs
+outputs/
+.design-studio/cache/
+.design-studio/history/
+.design-studio/temp/
+
+# Local backup of pre-clone scaffolding (not part of the repo)
+_dis_local_backup/
+
+# OS
+.DS_Store
+Thumbs.db
