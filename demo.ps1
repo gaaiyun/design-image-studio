@@ -2,7 +2,7 @@
 # Design Image Studio - Windows PowerShell Demo Script
 # =============================================================
 # 用法:
-#   1. cd "g:\design agent\design-image-studio"
+#   1. cd "<你的项目目录>\design-image-studio"
 #   2. .\demo.ps1                      # 跑 dry-run, 不需要 API Key
 #   3. .\demo.ps1 -Generate            # 真实生图, 需要在 .env 里配好 ARK_API_KEY
 #   4. .\demo.ps1 -Task product        # 改任务类型
