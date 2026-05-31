@@ -23,17 +23,17 @@
 
 | 路径 | 角色 |
 |---|---|
-| `g:\design agent\design-image-studio\` | **主项目目录**（开发/编辑都在这里） |
-| `C:\Users\gaaiy\.cursor\skills\design-image-studio\` | Cursor 用户级 skill（junction，链接到主目录） |
-| `C:\Users\gaaiy\.claude\skills\design-image-studio\` | Claude Code 用户级 skill（junction，链接到主目录） |
+| `<你的项目目录>\design-image-studio\` | **主项目目录**（开发/编辑都在这里） |
+| `C:\Users\<用户名>\.cursor\skills\design-image-studio\` | Cursor 用户级 skill（junction，链接到主目录） |
+| `C:\Users\<用户名>\.claude\skills\design-image-studio\` | Claude Code 用户级 skill（junction，链接到主目录） |
 
 > Junction 不占额外空间，编辑主目录文件，两边自动同步。
 
 验证 junction 是否生效：
 
 ```powershell
-ls C:\Users\gaaiy\.cursor\skills\design-image-studio
-ls C:\Users\gaaiy\.claude\skills\design-image-studio
+ls C:\Users\<用户名>\.cursor\skills\design-image-studio
+ls C:\Users\<用户名>\.claude\skills\design-image-studio
 ```
 
 两条命令应该都列出 `SKILL.md / scripts / references / assets` 等文件。
@@ -47,7 +47,7 @@ ls C:\Users\gaaiy\.claude\skills\design-image-studio
 ### 安装依赖
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 pip install -r requirements.txt
 ```
 
@@ -60,7 +60,7 @@ pip install -r requirements.txt
 ### 使用虚拟环境（推荐）
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -80,7 +80,7 @@ pip install -r requirements.txt
 ## 4. 配置 .env
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 Copy-Item .env.example .env
 notepad .env
 ```
@@ -102,7 +102,7 @@ $env:ARK_API_KEY = "你的_API_KEY"
 这是**不需要 API Key 也能验证 skill 能跑通**的最快方式：
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 python scripts\design_image.py `
   --task poster `
   --brief "为 AI 训练营生成一张高冲击力招生海报，强调速度、增长、实战" `
@@ -130,7 +130,7 @@ python scripts\design_image.py `
 确认 .env 已配置后：
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 python scripts\design_image.py `
   --task poster `
   --brief "为 AI 训练营生成一张高冲击力招生海报，强调速度、增长、实战" `
@@ -358,11 +358,11 @@ python scripts\verify_image.py `
 ### 删除 junction（如果以后不想注册了）
 
 ```powershell
-cmd /c rmdir "C:\Users\gaaiy\.cursor\skills\design-image-studio"
-cmd /c rmdir "C:\Users\gaaiy\.claude\skills\design-image-studio"
+cmd /c rmdir "C:\Users\<用户名>\.cursor\skills\design-image-studio"
+cmd /c rmdir "C:\Users\<用户名>\.claude\skills\design-image-studio"
 ```
 
-> 注意：**rmdir 一个 junction 不会删除被链接的真实目录**，主项目仍然安全留在 `g:\design agent\design-image-studio`。
+> 注意：**rmdir 一个 junction 不会删除被链接的真实目录**，主项目仍然安全留在 `<你的项目目录>\design-image-studio`。
 
 ---
 

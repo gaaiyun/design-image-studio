@@ -20,7 +20,7 @@
 每个 case 推荐用法：
 
 ```powershell
-cd "g:\design agent\design-image-studio"
+cd "<你的项目目录>\design-image-studio"
 
 # 1. 阅读 brief
 notepad examples\case-xxx\brief.md
@@ -33,6 +33,6 @@ notepad examples\case-xxx\brief.md
 每个 case 都假定你已经：
 - 装好依赖（`pip install -r requirements.txt`）
 - 配好 `.env`（`ARK_API_KEY=...`）
-- 知道工作区在 `g:\design agent\design-image-studio`
+- 知道工作区在 `<你的项目目录>\design-image-studio`
 
 如果你**没有 API Key**，只能跑到 `--prompt-only` 这步看到设计推理，看不到真实图。
